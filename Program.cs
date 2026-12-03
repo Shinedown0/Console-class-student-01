@@ -38,7 +38,6 @@ namespace Console_Class_Student_01_ProgrammingBasic2
                     $"Course Code: {c.CourseCode}, " +
                     $"Course Credit: {c.CourseCredit}");
             }
-            //ddddddddddddd
 
             Course courseVal = new Course();
             Student studentVal = new Student();
